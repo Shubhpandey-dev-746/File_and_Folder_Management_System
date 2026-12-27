@@ -1,0 +1,59 @@
+# Build outputs
+build/
+bin/
+out/
+x64/
+x86/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+
+# Compiled binaries & object files (MinGW / g++ / MSVC)
+*.exe
+*.obj
+*.o
+*.out
+*.pdb
+*.ilk
+*.idb
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.pch
+*.ipch
+*.iobj
+*.ipdb
+
+# Visual Studio (MSVC) files
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.VC.db
+*.suo
+*.user
+
+# CMake / Ninja artifacts
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# VS Code & clangd cache
+.vscode/
+.cache/
+
+# Project runtime / generated data
+data.txt
+
+# OS junk files
+Thumbs.db
+Desktop.ini
+.DS_Store
