@@ -50,9 +50,6 @@ build.ninja
 .vscode/
 .cache/
 
-# Project runtime / generated data
-data.txt
-
 # OS junk files
 Thumbs.db
 Desktop.ini
